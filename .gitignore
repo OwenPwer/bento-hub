@@ -1,0 +1,13 @@
+﻿node_modules/
+dist/
+*.local
+/src-tauri/target/
+**/target/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+release-assets/
+RELEASE_NOTES.md
